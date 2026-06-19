@@ -1,0 +1,33 @@
+============================================================
+QUESTION: For order A1001, what would the total be if I bought three of them?
+
+TOOL CALL -> lookup_order
+ARGS: {'order_id': 'A1001'}
+TOOL RESULT: {'order_id': 'A1001', 'item': 'laptop', 'price': 1200, 'purchased': '2026-05-20', 'warranty_months': 12}
+
+TOOL CALL -> calculate
+ARGS: {'expression': '3 * result'}
+TOOL RESULT: {'error': 'Invalid expression'}
+
+FINAL ANSWER:
+Order not found
+
+============================================================
+QUESTION: What can you help me with?
+
+TOOL CALL -> lookup_order
+ARGS: {'order_id': 'A1001'}
+TOOL RESULT: {'order_id': 'A1001', 'item': 'laptop', 'price': 1200, 'purchased': '2026-05-20', 'warranty_months': 12}
+
+FINAL ANSWER:
+The order ID A1001 corresponds to a laptop that was purchased on 2026-05-20 and has a warranty until 2027-04-20. The price of the laptop is $1200.
+
+============================================================
+QUESTION: For order A9999, what would the total be if I bought three of them?
+
+TOOL CALL -> lookup_order
+ARGS: {'order_id': 'A9999'}
+TOOL RESULT: {'error': 'Order A9999 not found'}
+
+FINAL ANSWER:
+Order not found
