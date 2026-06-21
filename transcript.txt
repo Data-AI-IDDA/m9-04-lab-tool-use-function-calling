@@ -1,0 +1,14 @@
+Question: For order A1001, what would the total be if I bought three of them?
+Tool call: lookup_order({'order_id': 'A1001'})
+Tool result: {'item': 'laptop', 'price': 1200, 'purchased': '2026-05-20', 'warranty_months': 12}
+Tool call: calculate({'expression': '1200 * 3'})
+Tool result: 3600.0
+Final Answer: The total for three laptops (order A1001) would be 3600.0.
+
+Question: What can you help me with?
+Final Answer: I can help you look up order details and perform basic calculations.
+
+Question: Tell me about order A9999.
+Tool call: lookup_order({'order_id': 'A9999'})
+Tool result: {'error': 'order not found'}
+Final Answer: I'm sorry, but I couldn't find order A9999.
