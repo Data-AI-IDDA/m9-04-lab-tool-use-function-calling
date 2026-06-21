@@ -1,0 +1,33 @@
+
+======================================================================
+QUESTION: For order A1001, what would the total be if I bought three of them?
+======================================================================
+
+TOOL CALL: lookup_order
+ARGUMENTS: {
+  "order_id": "A1001"
+}
+TOOL RESULT: {
+  "order_id": "A1001",
+  "item": "laptop",
+  "price": 1200,
+  "purchased": "2026-05-20",
+  "warranty_months": 12
+}
+
+TOOL CALL: calculate
+ARGUMENTS: {
+  "expression": "1200 * 3"
+}
+TOOL RESULT: {
+  "expression": "1200 * 3",
+  "result": 3600
+}
+
+FINAL ANSWER: Three of order A1001 would cost 3600.
+
+======================================================================
+QUESTION: What can you help me with?
+======================================================================
+
+FINAL ANSWER: I can help you with looking up order information and performing calculations. What would you like to do today?
