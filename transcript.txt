@@ -1,0 +1,50 @@
+
+=========================================
+Prompt: For order A1001, what would the total be if I bought three of them?
+=========================================
+
+--- Turn 1 ---
+Model requested function call(s):
+  Function Name: lookup_order
+  Arguments:     {'order_id': 'A1001'}
+  Call ID:       34oshy1d
+  Result:        {'item': 'laptop', 'price': 1200, 'purchased': '2026-05-20', 'warranty_months': 12}
+
+--- Turn 2 ---
+Model requested function call(s):
+  Function Name: calculate
+  Arguments:     {'expression': '1200 * 3'}
+  Call ID:       s3fjxx3b
+  Result:        {'result': 3600.0}
+
+--- Turn 3 ---
+Model final response (text only):
+For order A1001, the item is a laptop priced at $1,200. If you were to buy three of them, the total would be **$3,600**.
+
+=========================================
+Prompt: What can you help me with?
+=========================================
+
+--- Turn 1 ---
+Model final response (text only):
+I can help you with a few specific tasks:
+
+1. **Look up order details:** If you have an order ID (like "A1001"), I can find information about it, such as the items purchased, price, purchase date, and warranty status.
+2. **Perform calculations:** I can solve simple math problems (for example, addition, multiplication, or calculating discounts). 
+
+How can I help you today?
+
+=========================================
+Prompt: Can you look up the details for order A9999?
+=========================================
+
+--- Turn 1 ---
+Model requested function call(s):
+  Function Name: lookup_order
+  Arguments:     {'order_id': 'A9999'}
+  Call ID:       zhatynq9
+  Result:        {'error': 'Order A9999 not found.'}
+
+--- Turn 2 ---
+Model final response (text only):
+I'm sorry, but I couldn't find any details for order A9999. It appears that order number does not exist in the system. Could you please double-check the order ID?
