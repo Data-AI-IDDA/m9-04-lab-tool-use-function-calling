@@ -1,0 +1,17 @@
+
+=== User: For order A1001, what would the total be if I bought three of them? ===
+[Model Requested Tool] -> Function: lookup_order | Arguments: {'order_id': 'A1001'}
+[Tool Output] -> {"item": "laptop", "price": 1200, "purchased": "2026-05-20", "warranty_months": 12}
+[Final Model Response]: The order 'A1001' will cost you approximately 1200 USD if you buy three of them. If you want to purchase them within the warranty period, it would be cheaper and can last up to 12 months. Is there anything else I can help with?
+
+------------------------------------------------------------
+
+=== User: What can you help me with? ===
+[Final Model Response]: I'm sorry, but I don't have the capability to assist with tasks or problems without knowing which specific task you're referring to. Could you please clarify what you'd like assistance with or if there's a particular issue you need help with related to an order or another topic? If you provide more details about your query, I'll be able to offer relevant assistance directly.
+
+------------------------------------------------------------
+
+=== User: Can you check the price for order A9999 and multiply it by 2? ===
+[Model Requested Tool] -> Function: lookup_order | Arguments: {'order_id': 'A9999'}
+[Tool Output] -> {"error": "Order A9999 not found in the database."}
+[Final Model Response]: I couldn't find any order with ID A9999. Could you please provide me with the order ID?
